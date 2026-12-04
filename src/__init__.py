@@ -1,0 +1,1 @@
+"""Synthetic claims lakehouse prototype."""
